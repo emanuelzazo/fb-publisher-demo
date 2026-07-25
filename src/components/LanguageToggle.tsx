@@ -7,7 +7,7 @@ export function LanguageToggle() {
 
   return (
     <div
-      className="fixed top-4 right-4 z-50 flex items-center gap-0.5 rounded-full bg-slate-900/90 backdrop-blur-md ring-1 ring-slate-700/70 p-1 shadow-lg shadow-black/30"
+      className="fixed top-[76px] right-4 z-[60] flex items-center gap-0.5 rounded-full bg-slate-900/90 backdrop-blur-md ring-1 ring-slate-700/70 p-1 shadow-lg shadow-black/30"
       role="group"
       aria-label="Language switch / Cambiar idioma"
     >
